@@ -114,7 +114,7 @@ Para ejecutar el proyecto se necesita:
 1. Clonar el repositorio.
 
 ```bash
-git clone https://github.com/USUARIO/Sistema-Banco.git
+git clone https://github.com/delgadosarith9-collab/Sistema-Banco.git
 ```
 
 2. Copiar la carpeta del proyecto dentro del directorio:
